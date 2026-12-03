@@ -27,38 +27,7 @@ Postgraduate Student in Computational Thinking & Programming in Basic Education
 
 ---
 
-
-## `01` / ABOUT
-
-<div align="center">
-
-### Technology with purpose. Security by design.
-
-</div>
-
-I'm a **Credit Card Fraud Analyst** with an academic background in Information Security and a strong interest in Artificial Intelligence, Cybersecurity and technological innovation.
-
-My journey combines professional experience in financial security with research and continuous learning in computing.
-
-Currently pursuing postgraduate studies in **Computational Thinking and Programming in Basic Education**, exploring how technology, programming and logical reasoning can transform education.
-
-<br/>
-
-**WHAT DRIVES MY WORK**
-
-`01` Financial Security — Fraud Analysis & Prevention
-
-`02` Cybersecurity — Threat Detection & Research
-
-`03` Artificial Intelligence — Machine Learning Applications
-
-`04` Technology Education — Programming & Computational Thinking
-
-
-
----
-
-## `02` — TECH STACK
+## TECH STACK
 
 <div align="center">
 
@@ -78,66 +47,7 @@ Currently pursuing postgraduate studies in **Computational Thinking and Programm
 
 ---
 
-
-## `03` / EXPERTISE & ACADEMIC FOCUS
-
-<div align="center">
-
-**Connecting financial security, intelligent systems and education.**
-
-</div>
-
-### ◈ FINANCIAL SECURITY
-Credit Card Fraud Analysis · Fraud Prevention · Risk Identification
-
-### ◈ CYBERSECURITY & RESEARCH
-Blue Team · Purple Team · Threat Detection · IoT Security · CTF
-
-### ◈ ARTIFICIAL INTELLIGENCE
-Machine Learning · Predictive Models · Data Analysis · Python
-
-### ◈ CLOUD & ENGINEERING
-AWS · Linux · Docker · Kubernetes · DevSecOps
-
-### ◈ COMPUTING & EDUCATION
-Computational Thinking · Programming Education · Arduino · Educational Robotics
-
----
-
-<sub>Professional practice · Academic research · Continuous development</sub>
-
----
-
-## `04` — RESEARCH & PROJECTS
-
-**IoT Botnet & DDoS Detection**
-
-Research on machine learning models and undersampling techniques for detecting DDoS attacks orchestrated by IoT botnets.
-
-**Detect.AI**
-
-Research initiative focused on applying machine learning to intrusion and cyberattack detection.
-
-**Computational Thinking & Education**
-
-Exploring logical reasoning, programming education, Arduino and educational robotics as tools for developing computational thinking.
-
----
-
-## `05` — CURRENT INTERESTS
-
-- Financial Fraud Detection
-- Artificial Intelligence for Cybersecurity
-- Machine Learning Applications
-- Post-Quantum Cryptography
-- Quantum Key Distribution
-- Computational Thinking in Education
-- Educational Robotics & Arduino
-- Cloud Security & DevSecOps
-
----
-
-## `06` — GITHUB ANALYTICS
+##  GITHUB ANALYTICS
 
 <div align="center">
 
