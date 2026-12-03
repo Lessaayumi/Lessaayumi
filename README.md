@@ -2,13 +2,13 @@
 
 <div align="center">
 
-# LESSA AYUMI
+# <span style="color:#A78BFA;"> LESSA AYUMI
 
 ### <span style="color:#A78BFA;">FRAUD PREVENTION</span> · <span style="color:#8B5CF6;">CYBERSECURITY</span> · <span style="color:#60A5FA;">TECHNOLOGY</span>
 
 **Credit Card Fraud Analyst | Cybersecurity Researcher**
 
-Purple Team | Hacker Community | Cybersecurity Research
+**Purple Team | Hacker Community | Cybersecurity Research**
 
 <img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&size=15&duration=3000&pause=1000&color=BFA5FF&center=true&vCenter=true&width=700&lines=Financial+Security+%26+Fraud+Prevention;Purple+Team+%7C+Cybersecurity+Research;Machine+Learning+%26+Threat+Detection;Hacker+Community+%7C+Knowledge+Sharing;Researching+Technology.+Building+Solutions." />
 
