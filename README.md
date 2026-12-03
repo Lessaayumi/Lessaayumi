@@ -33,7 +33,7 @@ Postgraduate Student in Computational Thinking & Programming in Basic Education
 
 ### PROGRAMMING & DEVELOPMENT
 
-<img src="https://skillicons.dev/icons?i=python,c,cpp,bash,sql,git,github" />
+<img src="https://skillicons.dev/icons?i=python,c,cpp,bash,git,github" />
 
 ### CLOUD & INFRASTRUCTURE
 
