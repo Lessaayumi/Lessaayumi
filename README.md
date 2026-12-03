@@ -2,7 +2,7 @@
 
 <div align="center">
 
-# <span style="color:#A78BFA;"> LESSA AYUMI
+# LESSA AYUMI
 
 ### <span style="color:#A78BFA;">FRAUD PREVENTION</span> · <span style="color:#8B5CF6;">CYBERSECURITY</span> · <span style="color:#60A5FA;">TECHNOLOGY</span>
 
@@ -24,7 +24,7 @@
 <img src="https://img.shields.io/badge/DETECT.AI-0D0B14?style=for-the-badge&logo=databricks&logoColor=60A5FA"/>
 </a>
 
-<br/><br/>
+<br/>
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0D0B14&height=2&section=header"/>
 
