@@ -83,6 +83,7 @@ Postgraduate Student in Computational Thinking & Programming in Basic Education
 
 </div>
 
+<div align="center">
 
 *“We can only see a short distance ahead, but we can see plenty there that needs to be done.”*
 
