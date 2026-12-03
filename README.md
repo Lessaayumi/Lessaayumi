@@ -78,23 +78,11 @@ Postgraduate Student in Computational Thinking & Programming in Basic Education
 
 <div align="center">
 
-<img height="160" src="https://github-readme-stats.vercel.app/api?username=lessaayumi&show_icons=true&bg_color=15121C&title_color=C9A7E8&text_color=D8D0E0&icon_color=DDA8C7&border_color=30263B&hide_border=false&rank_icon=github" />
-
-<img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=lessaayumi&layout=compact&bg_color=15121C&title_color=C9A7E8&text_color=D8D0E0&border_color=30263B&hide_border=false" />
-
-<br/><br/>
 
 <img width="90%" src="https://streak-stats.demolab.com?user=lessaayumi&background=15121C&ring=C9A7E8&fire=DDA8C7&currStreakLabel=C9A7E8&sideLabels=BFA9D1&currStreakNum=E8DDED&sideNums=D8D0E0&dates=8F829C&border=30263B" />
 
 </div>
 
----
-
-<div align="center">
-
-### ✧ ANALYZING · RESEARCHING · BUILDING ✧
-
-<br/>
 
 *“We can only see a short distance ahead, but we can see plenty there that needs to be done.”*
 
