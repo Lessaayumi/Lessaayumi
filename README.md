@@ -28,7 +28,7 @@ Postgraduate Student in Computational Thinking & Programming in Basic Education
 ---
 
 
-## `02` / TECHNOLOGY STACK
+## TECHNOLOGY STACK
 
 <div align="center">
 
