@@ -1,29 +1,35 @@
 
+
 <div align="center">
 
 # LESSA AYUMI
 
-### FRAUD PREVENTION · CYBERSECURITY · TECHNOLOGY
+### <span style="color:#A78BFA;">FRAUD PREVENTION</span> · <span style="color:#8B5CF6;">CYBERSECURITY</span> · <span style="color:#60A5FA;">TECHNOLOGY</span>
 
 **Credit Card Fraud Analyst | Cybersecurity Researcher**
 
-Purple Team | Hacker Community | Cybersecurity Researcher
+Purple Team | Hacker Community | Cybersecurity Research
 
-<img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&size=15&duration=3000&pause=1000&color=A78BFA&center=true&vCenter=true&width=650&lines=Financial+Security+%26+Fraud+Prevention;Cybersecurity+%26+Machine+Learning;Computational+Thinking+%26+Education;Researching+Technology.+Building+Solutions." />
+<img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&size=15&duration=3000&pause=1000&color=BFA5FF&center=true&vCenter=true&width=700&lines=Financial+Security+%26+Fraud+Prevention;Purple+Team+%7C+Cybersecurity+Research;Machine+Learning+%26+Threat+Detection;Hacker+Community+%7C+Knowledge+Sharing;Researching+Technology.+Building+Solutions." />
 
 <br/>
 
 <a href="https://www.linkedin.com/in/alessandradesouzalopes">
-<img src="https://img.shields.io/badge/LinkedIn-Connect-8B5CF6?style=for-the-badge&logo=linkedin&logoColor=white"/>
+<img src="https://img.shields.io/badge/LINKEDIN-0D0B14?style=for-the-badge&logo=linkedin&logoColor=A78BFA"/>
 </a>
 <a href="https://lattes.cnpq.br/1980222652072967">
-<img src="https://img.shields.io/badge/Lattes-Research-6366F1?style=for-the-badge&logo=readthedocs&logoColor=white"/>
+<img src="https://img.shields.io/badge/LATTES-0D0B14?style=for-the-badge&logo=readthedocs&logoColor=C4B5FD"/>
 </a>
 <a href="https://detectai.fatecourinhos.edu.br">
-<img src="https://img.shields.io/badge/Detect.AI-Research-0EA5E9?style=for-the-badge&logo=databricks&logoColor=white"/>
+<img src="https://img.shields.io/badge/DETECT.AI-0D0B14?style=for-the-badge&logo=databricks&logoColor=60A5FA"/>
 </a>
 
+<br/><br/>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0D0B14&height=2&section=header"/>
+
 </div>
+
 
 ---
 
