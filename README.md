@@ -27,25 +27,40 @@ Postgraduate Student in Computational Thinking & Programming in Basic Education
 
 ---
 
-## TECH STACK
+
+## `02` / TECHNOLOGY STACK
 
 <div align="center">
 
 ### PROGRAMMING & DEVELOPMENT
 
-<img src="https://skillicons.dev/icons?i=python,c,cpp,bash,git,github" />
+<img src="https://img.shields.io/badge/Python-181825?style=for-the-badge&logo=python&logoColor=3776AB"/>
+<img src="https://img.shields.io/badge/C-181825?style=for-the-badge&logo=c&logoColor=A8B9CC"/>
+<img src="https://img.shields.io/badge/C++-181825?style=for-the-badge&logo=cplusplus&logoColor=00599C"/>
+<img src="https://img.shields.io/badge/Bash-181825?style=for-the-badge&logo=gnubash&logoColor=4EAA25"/>
+<img src="https://img.shields.io/badge/Git-181825?style=for-the-badge&logo=git&logoColor=F05032"/>
+<img src="https://img.shields.io/badge/GitHub-181825?style=for-the-badge&logo=github&logoColor=FFFFFF"/>
+
+<br/>
 
 ### CLOUD & INFRASTRUCTURE
 
-<img src="https://skillicons.dev/icons?i=aws,linux,docker,kubernetes" />
+<img src="https://img.shields.io/badge/AWS-181825?style=for-the-badge&logo=amazonwebservices&logoColor=FF9900"/>
+<img src="https://img.shields.io/badge/Linux-181825?style=for-the-badge&logo=linux&logoColor=FCC624"/>
+<img src="https://img.shields.io/badge/Docker-181825?style=for-the-badge&logo=docker&logoColor=2496ED"/>
+<img src="https://img.shields.io/badge/Kubernetes-181825?style=for-the-badge&logo=kubernetes&logoColor=326CE5"/>
+
+<br/>
 
 ### DATA & MACHINE LEARNING
 
-<img src="https://skillicons.dev/icons?i=python,sklearn,tensorflow" />
+<img src="https://img.shields.io/badge/Scikit--Learn-181825?style=for-the-badge&logo=scikitlearn&logoColor=F7931E"/>
+<img src="https://img.shields.io/badge/TensorFlow-181825?style=for-the-badge&logo=tensorflow&logoColor=FF6F00"/>
+<img src="https://img.shields.io/badge/Pandas-181825?style=for-the-badge&logo=pandas&logoColor=150458"/>
+<img src="https://img.shields.io/badge/NumPy-181825?style=for-the-badge&logo=numpy&logoColor=4DABCF"/>
 
 </div>
 
----
 
 ##  GITHUB ANALYTICS
 
