@@ -59,6 +59,18 @@ Postgraduate Student in Computational Thinking & Programming in Basic Education
 <img src="https://img.shields.io/badge/Pandas-181825?style=for-the-badge&logo=pandas&logoColor=150458"/>
 <img src="https://img.shields.io/badge/NumPy-181825?style=for-the-badge&logo=numpy&logoColor=4DABCF"/>
 
+<br/>
+
+### ROBOTICS & HARDWARE PROTOTYPING
+
+<img src="https://img.shields.io/badge/Arduino-181825?style=for-the-badge&logo=arduino&logoColor=00979D"/>
+<img src="https://img.shields.io/badge/ESP32-181825?style=for-the-badge&logo=espressif&logoColor=E7352C"/>
+<img src="https://img.shields.io/badge/Raspberry%20Pi-181825?style=for-the-badge&logo=raspberrypi&logoColor=C51A4A"/>
+<img src="https://img.shields.io/badge/Embedded%20Systems-181825?style=for-the-badge&logo=linux&logoColor=A78BFA"/>
+<img src="https://img.shields.io/badge/IoT-181825?style=for-the-badge&logo=internetofthings&logoColor=38BDF8"/>
+<img src="https://img.shields.io/badge/Robotics-181825?style=for-the-badge&logo=robotframework&logoColor=FFFFFF"/>
+
+
 </div>
 
 
