@@ -76,16 +76,15 @@ Postgraduate Student in Computational Thinking & Programming in Basic Education
 
 ##  GITHUB ANALYTICS
 
-
 <div align="center">
 
-<img height="160" src="https://github-readme-stats.vercel.app/api?username=lessaayumi&show_icons=true&theme=default&bg_color=FBF8FF&title_color=9575CD&text_color=77718A&icon_color=C792EA&border_color=E9DDF5&hide_border=false&rank_icon=github" />
+<img height="160" src="https://github-readme-stats.vercel.app/api?username=lessaayumi&show_icons=true&bg_color=15121C&title_color=C9A7E8&text_color=D8D0E0&icon_color=DDA8C7&border_color=30263B&hide_border=false&rank_icon=github" />
 
-<img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=lessaayumi&layout=compact&theme=default&bg_color=FBF8FF&title_color=9575CD&text_color=77718A&border_color=E9DDF5&hide_border=false" />
+<img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=lessaayumi&layout=compact&bg_color=15121C&title_color=C9A7E8&text_color=D8D0E0&border_color=30263B&hide_border=false" />
 
 <br/><br/>
 
-<img width="90%" src="https://streak-stats.demolab.com?user=lessaayumi&theme=default&background=FBF8FF&ring=C792EA&fire=D8A7C7&currStreakLabel=9575CD&sideLabels=9575CD&currStreakNum=77718A&sideNums=77718A&dates=B5A9C8&border=E9DDF5" />
+<img width="90%" src="https://streak-stats.demolab.com?user=lessaayumi&background=15121C&ring=C9A7E8&fire=DDA8C7&currStreakLabel=C9A7E8&sideLabels=BFA9D1&currStreakNum=E8DDED&sideNums=D8D0E0&dates=8F829C&border=30263B" />
 
 </div>
 
@@ -93,17 +92,18 @@ Postgraduate Student in Computational Thinking & Programming in Basic Education
 
 <div align="center">
 
-### ✧ ANALYZING · RESEARCHING · CREATING ✧
-
-*Where curiosity meets technology, and knowledge becomes innovation.*
+### ✧ ANALYZING · RESEARCHING · BUILDING ✧
 
 <br/>
 
-<img src="https://komarev.com/ghpvc/?username=lessaayumi&style=flat-square&color=C792EA&label=PROFILE+VISITS" />
+*“We can only see a short distance ahead, but we can see plenty there that needs to be done.”*
+
+**— Alan Turing**
 
 <br/><br/>
 
-<sub>Made with curiosity, dedication & a little bit of lavender.</sub>
+<img src="https://komarev.com/ghpvc/?username=lessaayumi&style=flat-square&color=C9A7E8&label=PROFILE+VISITS" />
 
 </div>
+
 
