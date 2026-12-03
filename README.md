@@ -76,15 +76,16 @@ Postgraduate Student in Computational Thinking & Programming in Basic Education
 
 ##  GITHUB ANALYTICS
 
+
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=lessaayumi&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
+<img height="160" src="https://github-readme-stats.vercel.app/api?username=lessaayumi&show_icons=true&theme=default&bg_color=FBF8FF&title_color=9575CD&text_color=77718A&icon_color=C792EA&border_color=E9DDF5&hide_border=false&rank_icon=github" />
 
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=lessaayumi&layout=compact&theme=tokyonight&hide_border=true" />
+<img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=lessaayumi&layout=compact&theme=default&bg_color=FBF8FF&title_color=9575CD&text_color=77718A&border_color=E9DDF5&hide_border=false" />
 
-<br/>
+<br/><br/>
 
-<img width="95%" src="https://streak-stats.demolab.com?user=lessaayumi&theme=tokyonight&hide_border=true" />
+<img width="90%" src="https://streak-stats.demolab.com?user=lessaayumi&theme=default&background=FBF8FF&ring=C792EA&fire=D8A7C7&currStreakLabel=9575CD&sideLabels=9575CD&currStreakNum=77718A&sideNums=77718A&dates=B5A9C8&border=E9DDF5" />
 
 </div>
 
@@ -92,11 +93,17 @@ Postgraduate Student in Computational Thinking & Programming in Basic Education
 
 <div align="center">
 
-### ANALYZING · RESEARCHING · BUILDING
+### ✧ ANALYZING · RESEARCHING · CREATING ✧
 
-*Where security, intelligence and education meet.*
+*Where curiosity meets technology, and knowledge becomes innovation.*
 
-<img src="https://komarev.com/ghpvc/?username=lessaayumi&style=flat-square&color=8B5CF6&label=PROFILE+VIEWS" />
+<br/>
+
+<img src="https://komarev.com/ghpvc/?username=lessaayumi&style=flat-square&color=C792EA&label=PROFILE+VISITS" />
+
+<br/><br/>
+
+<sub>Made with curiosity, dedication & a little bit of lavender.</sub>
 
 </div>
 
