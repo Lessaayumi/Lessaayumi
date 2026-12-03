@@ -30,48 +30,57 @@ Purple Team | Hacker Community | Cybersecurity Researcher
 
 ## TECHNOLOGY STACK
 
-<div align="center">
+\<div align="center">
 
 ### PROGRAMMING & DEVELOPMENT
 
-<img src="https://img.shields.io/badge/Python-181825?style=for-the-badge&logo=python&logoColor=3776AB"/>
-<img src="https://img.shields.io/badge/C-181825?style=for-the-badge&logo=c&logoColor=A8B9CC"/>
-<img src="https://img.shields.io/badge/C++-181825?style=for-the-badge&logo=cplusplus&logoColor=00599C"/>
-<img src="https://img.shields.io/badge/Bash-181825?style=for-the-badge&logo=gnubash&logoColor=4EAA25"/>
-<img src="https://img.shields.io/badge/Git-181825?style=for-the-badge&logo=git&logoColor=F05032"/>
-<img src="https://img.shields.io/badge/GitHub-181825?style=for-the-badge&logo=github&logoColor=FFFFFF"/>
+\<img src="[https://img.shields.io/badge/Python-0D0B14?style=for-the-badge&logo=python&logoColor=A78BFA](https://img.shields.io/badge/Python-0D0B14?style=for-the-badge\&logo=python\&logoColor=A78BFA)"/>
+\<img src="[https://img.shields.io/badge/C-0D0B14?style=for-the-badge&logo=c&logoColor=C4B5FD](https://img.shields.io/badge/C-0D0B14?style=for-the-badge\&logo=c\&logoColor=C4B5FD)"/>
+\<img src="[https://img.shields.io/badge/C++-0D0B14?style=for-the-badge&logo=cplusplus&logoColor=A78BFA](https://img.shields.io/badge/C++-0D0B14?style=for-the-badge\&logo=cplusplus\&logoColor=A78BFA)"/>
+\<img src="[https://img.shields.io/badge/Bash-0D0B14?style=for-the-badge&logo=gnubash&logoColor=C4B5FD](https://img.shields.io/badge/Bash-0D0B14?style=for-the-badge\&logo=gnubash\&logoColor=C4B5FD)"/>
+\<img src="[https://img.shields.io/badge/Git-0D0B14?style=for-the-badge&logo=git&logoColor=A78BFA](https://img.shields.io/badge/Git-0D0B14?style=for-the-badge\&logo=git\&logoColor=A78BFA)"/>
+\<img src="[https://img.shields.io/badge/GitHub-0D0B14?style=for-the-badge&logo=github&logoColor=C4B5FD](https://img.shields.io/badge/GitHub-0D0B14?style=for-the-badge\&logo=github\&logoColor=C4B5FD)"/>
 
-<br/>
+\<br/>
 
-### CLOUD & INFRASTRUCTURE
+### CLOUD, INFRASTRUCTURE & DEVOPS
 
-<img src="https://img.shields.io/badge/AWS-181825?style=for-the-badge&logo=amazonwebservices&logoColor=FF9900"/>
-<img src="https://img.shields.io/badge/Linux-181825?style=for-the-badge&logo=linux&logoColor=FCC624"/>
-<img src="https://img.shields.io/badge/Docker-181825?style=for-the-badge&logo=docker&logoColor=2496ED"/>
-<img src="https://img.shields.io/badge/Kubernetes-181825?style=for-the-badge&logo=kubernetes&logoColor=326CE5"/>
+\<img src="[https://img.shields.io/badge/AWS-0D0B14?style=for-the-badge&logo=amazonwebservices&logoColor=A78BFA](https://img.shields.io/badge/AWS-0D0B14?style=for-the-badge\&logo=amazonwebservices\&logoColor=A78BFA)"/>
+\<img src="[https://img.shields.io/badge/Linux-0D0B14?style=for-the-badge&logo=linux&logoColor=C4B5FD](https://img.shields.io/badge/Linux-0D0B14?style=for-the-badge\&logo=linux\&logoColor=C4B5FD)"/>
+\<img src="[https://img.shields.io/badge/Docker-0D0B14?style=for-the-badge&logo=docker&logoColor=A78BFA](https://img.shields.io/badge/Docker-0D0B14?style=for-the-badge\&logo=docker\&logoColor=A78BFA)"/>
+\<img src="[https://img.shields.io/badge/Kubernetes-0D0B14?style=for-the-badge&logo=kubernetes&logoColor=C4B5FD](https://img.shields.io/badge/Kubernetes-0D0B14?style=for-the-badge\&logo=kubernetes\&logoColor=C4B5FD)"/>
 
-<br/>
+\<br/>
+
+### CYBERSECURITY & ETHICAL HACKING
+
+\<img src="[https://img.shields.io/badge/Kali%20Linux-0D0B14?style=for-the-badge&logo=kalilinux&logoColor=A78BFA](https://img.shields.io/badge/Kali%20Linux-0D0B14?style=for-the-badge\&logo=kalilinux\&logoColor=A78BFA)"/>
+\<img src="[https://img.shields.io/badge/Nmap-0D0B14?style=for-the-badge&logo=linux&logoColor=C4B5FD](https://img.shields.io/badge/Nmap-0D0B14?style=for-the-badge\&logo=linux\&logoColor=C4B5FD)"/>
+\<img src="[https://img.shields.io/badge/Wireshark-0D0B14?style=for-the-badge&logo=wireshark&logoColor=A78BFA](https://img.shields.io/badge/Wireshark-0D0B14?style=for-the-badge\&logo=wireshark\&logoColor=A78BFA)"/>
+\<img src="[https://img.shields.io/badge/Burp%20Suite-0D0B14?style=for-the-badge&logo=burpsuite&logoColor=C4B5FD](https://img.shields.io/badge/Burp%20Suite-0D0B14?style=for-the-badge\&logo=burpsuite\&logoColor=C4B5FD)"/>
+\<img src="[https://img.shields.io/badge/Metasploit-0D0B14?style=for-the-badge&logo=metasploit&logoColor=A78BFA](https://img.shields.io/badge/Metasploit-0D0B14?style=for-the-badge\&logo=metasploit\&logoColor=A78BFA)"/>
+\<img src="[https://img.shields.io/badge/OWASP%20ZAP-0D0B14?style=for-the-badge&logo=owasp&logoColor=C4B5FD](https://img.shields.io/badge/OWASP%20ZAP-0D0B14?style=for-the-badge\&logo=owasp\&logoColor=C4B5FD)"/>
+\<img src="[https://img.shields.io/badge/Wazuh-0D0B14?style=for-the-badge&logo=wazuh&logoColor=A78BFA](https://img.shields.io/badge/Wazuh-0D0B14?style=for-the-badge\&logo=wazuh\&logoColor=A78BFA)"/>
+\<img src="[https://img.shields.io/badge/Splunk-0D0B14?style=for-the-badge&logo=splunk&logoColor=C4B5FD](https://img.shields.io/badge/Splunk-0D0B14?style=for-the-badge\&logo=splunk\&logoColor=C4B5FD)"/>
+
+\<br/>
 
 ### DATA & MACHINE LEARNING
 
-<img src="https://img.shields.io/badge/Scikit--Learn-181825?style=for-the-badge&logo=scikitlearn&logoColor=F7931E"/>
-<img src="https://img.shields.io/badge/TensorFlow-181825?style=for-the-badge&logo=tensorflow&logoColor=FF6F00"/>
-<img src="https://img.shields.io/badge/Pandas-181825?style=for-the-badge&logo=pandas&logoColor=150458"/>
-<img src="https://img.shields.io/badge/NumPy-181825?style=for-the-badge&logo=numpy&logoColor=4DABCF"/>
+\<img src="[https://img.shields.io/badge/Scikit--Learn-0D0B14?style=for-the-badge&logo=scikitlearn&logoColor=A78BFA](https://img.shields.io/badge/Scikit--Learn-0D0B14?style=for-the-badge\&logo=scikitlearn\&logoColor=A78BFA)"/> \<img src="[https://img.shields.io/badge/TensorFlow-0D0B14?style=for-the-badge&logo=tensorflow&logoColor=C4B5FD](https://img.shields.io/badge/TensorFlow-0D0B14?style=for-the-badge\&logo=tensorflow\&logoColor=C4B5FD)"/> \<img src="[https://img.shields.io/badge/Pandas-0D0B14?style=for-the-badge&logo=pandas&logoColor=A78BFA](https://img.shields.io/badge/Pandas-0D0B14?style=for-the-badge\&logo=pandas\&logoColor=A78BFA)"/> \<img src="[https://img.shields.io/badge/NumPy-0D0B14?style=for-the-badge&logo=numpy&logoColor=C4B5FD](https://img.shields.io/badge/NumPy-0D0B14?style=for-the-badge\&logo=numpy\&logoColor=C4B5FD)"/>
 
-<br/>
+\<br/>
 
 ### ROBOTICS & HARDWARE PROTOTYPING
 
-<img src="https://img.shields.io/badge/Arduino-181825?style=for-the-badge&logo=arduino&logoColor=00979D"/>
-<img src="https://img.shields.io/badge/ESP32-181825?style=for-the-badge&logo=espressif&logoColor=E7352C"/>
-<img src="https://img.shields.io/badge/Raspberry%20Pi-181825?style=for-the-badge&logo=raspberrypi&logoColor=C51A4A"/>
-<img src="https://img.shields.io/badge/Embedded%20Systems-181825?style=for-the-badge&logo=linux&logoColor=A78BFA"/>
-<img src="https://img.shields.io/badge/IoT-181825?style=for-the-badge&logo=internetofthings&logoColor=38BDF8"/>
-<img src="https://img.shields.io/badge/Robotics-181825?style=for-the-badge&logo=robotframework&logoColor=FFFFFF"/>
+\<img src="[https://img.shields.io/badge/Arduino-0D0B14?style=for-the-badge&logo=arduino&logoColor=A78BFA](https://img.shields.io/badge/Arduino-0D0B14?style=for-the-badge\&logo=arduino\&logoColor=A78BFA)"/>
+\<img src="[https://img.shields.io/badge/ESP32-0D0B14?style=for-the-badge&logo=espressif&logoColor=C4B5FD](https://img.shields.io/badge/ESP32-0D0B14?style=for-the-badge\&logo=espressif\&logoColor=C4B5FD)"/>
+\<img src="[https://img.shields.io/badge/Raspberry%20Pi-0D0B14?style=for-the-badge&logo=raspberrypi&logoColor=A78BFA](https://img.shields.io/badge/Raspberry%20Pi-0D0B14?style=for-the-badge\&logo=raspberrypi\&logoColor=A78BFA)"/>
+\<img src="[https://img.shields.io/badge/Embedded%20Systems-0D0B14?style=for-the-badge&logo=linux&logoColor=C4B5FD](https://img.shields.io/badge/Embedded%20Systems-0D0B14?style=for-the-badge\&logo=linux\&logoColor=C4B5FD)"/>
+\<img src="[https://img.shields.io/badge/IoT-0D0B14?style=for-the-badge&logo=internetofthings&logoColor=A78BFA](https://img.shields.io/badge/IoT-0D0B14?style=for-the-badge\&logo=internetofthings\&logoColor=A78BFA)"/>
+\<img src="[https://img.shields.io/badge/Robotics-0D0B14?style=for-the-badge&logo=robotframework&logoColor=C4B5FD](https://img.shields.io/badge/Robotics-0D0B14?style=for-the-badge\&logo=robotframework\&logoColor=C4B5FD)"/>
 
-
-</div>
+\</div>
 
 
 ##  GITHUB ANALYTICS
