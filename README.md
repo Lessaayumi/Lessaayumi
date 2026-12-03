@@ -83,8 +83,8 @@ Postgraduate Student in Computational Thinking & Programming in Basic Education
 
 </div>
 
-<div align="center">
-</div>
+
+<br/><br/>
 
 <div align="center">
 
