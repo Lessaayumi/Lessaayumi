@@ -27,24 +27,34 @@ Postgraduate Student in Computational Thinking & Programming in Basic Education
 
 ---
 
-## `01` — ABOUT ME
 
-I'm a technology professional working at the intersection of **Financial Security, Cybersecurity, Artificial Intelligence and Education**.
+## `01` / ABOUT
 
-Currently working as a **Credit Card Fraud Analyst**, focusing on fraud analysis, risk identification and financial security.
+<div align="center">
 
-I hold a degree in Information Security and am currently pursuing postgraduate studies in **Computational Thinking and Programming in Basic Education**.
+### Technology with purpose. Security by design.
 
-My background combines professional experience, academic research and hands-on technology development.
+</div>
 
-**Areas of interest:**
+I'm a **Credit Card Fraud Analyst** with an academic background in Information Security and a strong interest in Artificial Intelligence, Cybersecurity and technological innovation.
 
-- Financial Security & Fraud Prevention
-- Cybersecurity & Threat Detection
-- Artificial Intelligence & Machine Learning
-- Computational Thinking & Computer Science Education
-- Cloud Infrastructure & DevSecOps
-- Educational Robotics & Arduino
+My journey combines professional experience in financial security with research and continuous learning in computing.
+
+Currently pursuing postgraduate studies in **Computational Thinking and Programming in Basic Education**, exploring how technology, programming and logical reasoning can transform education.
+
+<br/>
+
+**WHAT DRIVES MY WORK**
+
+`01` Financial Security — Fraud Analysis & Prevention
+
+`02` Cybersecurity — Threat Detection & Research
+
+`03` Artificial Intelligence — Machine Learning Applications
+
+`04` Technology Education — Programming & Computational Thinking
+
+
 
 ---
 
@@ -68,16 +78,33 @@ My background combines professional experience, academic research and hands-on t
 
 ---
 
-## `03` — PROFESSIONAL & ACADEMIC JOURNEY
 
-| Field | Focus |
-|---|---|
-| Financial Security | Credit Card Fraud Analysis & Prevention |
-| Cybersecurity | Blue Team, Purple Team & Threat Detection |
-| Machine Learning | Predictive Models & Data Analysis |
-| Cloud Computing | AWS, Linux & Infrastructure |
-| Education & Technology | Computational Thinking & Programming |
-| Research | AI, IoT Security & DDoS Detection |
+## `03` / EXPERTISE & ACADEMIC FOCUS
+
+<div align="center">
+
+**Connecting financial security, intelligent systems and education.**
+
+</div>
+
+### ◈ FINANCIAL SECURITY
+Credit Card Fraud Analysis · Fraud Prevention · Risk Identification
+
+### ◈ CYBERSECURITY & RESEARCH
+Blue Team · Purple Team · Threat Detection · IoT Security · CTF
+
+### ◈ ARTIFICIAL INTELLIGENCE
+Machine Learning · Predictive Models · Data Analysis · Python
+
+### ◈ CLOUD & ENGINEERING
+AWS · Linux · Docker · Kubernetes · DevSecOps
+
+### ◈ COMPUTING & EDUCATION
+Computational Thinking · Programming Education · Arduino · Educational Robotics
+
+---
+
+<sub>Professional practice · Academic research · Continuous development</sub>
 
 ---
 
