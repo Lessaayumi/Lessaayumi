@@ -7,7 +7,7 @@
 
 **Credit Card Fraud Analyst | Cybersecurity Researcher**
 
-Postgraduate Student in Computational Thinking & Programming in Basic Education
+Purple Team | Hacker Community | Cybersecurity Researcher
 
 <img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&size=15&duration=3000&pause=1000&color=A78BFA&center=true&vCenter=true&width=650&lines=Financial+Security+%26+Fraud+Prevention;Cybersecurity+%26+Machine+Learning;Computational+Thinking+%26+Education;Researching+Technology.+Building+Solutions." />
 
